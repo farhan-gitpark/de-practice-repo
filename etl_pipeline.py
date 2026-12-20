@@ -25,3 +25,8 @@ active_customers = df[df["status"] == "active"]
 # -----------------------------
 print("--- Active Customers ---")
 print(active_customers)
+
+
+
+# adding this line to pull it
+
